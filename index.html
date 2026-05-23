@@ -478,8 +478,19 @@ Happy Birthday to my favorite person 🤍 May your day be filled with love, laug
   </section>
   <footer class="site-footer"><div class="footer-stars">✦ ✦ ✦</div><p>Made with 💖 for my princess <strong>Wala</strong></p><p class="footer-year">© 2025 · A gift of love</p></footer>
 
-  <audio id="bgMusic" loop><source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3"></audio>
+<audio id="bgMusic" loop>
+  <source src="Afro_remix_Happy_birthday.mp3" type="audio/mp3">
+</audio>
 
+<button class="play-btn" onclick="playMusic()">
+  🎂 Play Birthday Song
+</button>
+
+<script>
+function playMusic() {
+  document.getElementById("bgMusic").play();
+}
+</script>
   <script>
     // ---- FULL SCRIPT - INTEGRATED ----
     (function(){
